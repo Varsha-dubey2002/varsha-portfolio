@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | Varsha Dubey</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    
+</head>
+<body>
+
+<!-- Include Header -->
+<header class="header">
+    <div class="container">
+        <div class="logo">
+            <h2>Varsha Dubey</h2>
+        </div>
+
+        <nav class="nav" id="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="menu-toggle" id="menuToggle">
+            ☰
+        </div>
+    </div>
+</header>
+
+<section class="contact-section">
+
+    <h1>Contact Me</h1>
+    <p>Open to full-time opportunities, internships, and exciting collaborations.</p>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <div class="icon">📞</div>
+            <h3>Phone</h3>
+            <p>+91 8881042528</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="icon">📧</div>
+            <h3>Email</h3>
+            <p>dubeyvarsha122@gmail.com</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="icon">📍</div>
+            <h3>Location</h3>
+            <p>India</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="icon">💼</div>
+            <h3>LinkedIn</h3>
+            <a href="https://www.linkedin.com/in/varsha-dubey-14b89424a/" target="_blank">
+                View Profile
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <div class="icon">💻</div>
+            <h3>GitHub</h3>
+            <a href="https://github.com/Varsha-dubey2002" target="_blank">
+                View Projects
+            </a>
+        </div>
+
+        <div class="contact-card highlight-card">
+            <h3>Let's Build Something Amazing 🚀</h3>
+            <p>
+                I’m always excited to work on impactful software solutions and innovative tech projects.
+            </p>
+            <a href="resume.pdf" download class="cta-btn">Download Resume</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Include Footer -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Professional Summary -->
+        <div class="footer-section">
+            <h3>Varsha Dubey</h3>
+            <p>
+                Software Engineer specializing in Java, Python, and Cloud-based 
+                web development. Passionate about building scalable backend systems, 
+                REST APIs, and distributed applications with clean and maintainable code.
+            </p>
+            <p class="highlight">
+                250+ DSA Problems Solved | Smart India Hackathon Finalist 2024
+            </p>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div class="footer-section">
+            <h4>Navigation</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Technical Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Technical Expertise -->
+        <div class="footer-section">
+            <h4>Core Expertise</h4>
+            <ul>
+                <li>Java & Python Development</li>
+                <li>Django & Flask</li>
+                <li>RESTful APIs & Microservices</li>
+                <li>Cloud Deployment (Azure, AWS, GCP)</li>
+                <li>MySQL & Database Optimization</li>
+            </ul>
+        </div>
+
+        <!-- Contact & Social -->
+        <div class="footer-section">
+            <h4>Connect With Me</h4>
+            <div class="contact-info">
+                <p>📞 +91 8881042528</p>
+                <p>📧 dubeyvarsha122@gmail.com</p>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/varsha-dubey-14b89424a/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/Varsha-dubey2002" target="_blank">GitHub</a>
+                <a href="resume.pdf" download class="resume-btn">Download Resume</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom Strip -->
+    <div class="footer-bottom">
+        <p>© 2026 Varsha Dubey | Software Engineer | Built with Passion & Clean Code</p>
+    </div>
+</footer>
+<script>
+    const cards = document.querySelectorAll(".contact-card");
+
+    cards.forEach(card => {
+        card.style.cursor = "pointer";
+
+        card.addEventListener("click", function () {
+
+            const title = this.querySelector("h3").innerText;
+
+            if (title === "Phone") {
+                window.location.assign("tel:+918881042528");
+            }
+
+            if (title === "Email") {
+                window.location.assign("mailto:dubeyvarsha122@gmail.com?subject=Regarding Job Opportunity");
+            }
+
+        });
+    });
+</script>
+</body>
+</html>
